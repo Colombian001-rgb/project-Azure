@@ -2,6 +2,7 @@
     ob_start();
     session_start();
     // session_destroy();
+    // Hello World
     require_once "models/DataBase.php";
     $controller = isset($_REQUEST['c']) ? $_REQUEST['c'] : "Landing";
     $route_controller = "controllers/" . $controller . ".php";
